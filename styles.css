@@ -1,0 +1,18 @@
+h1{
+    text-align: center;
+}
+
+div {
+  width: 300px;
+  background: whitesmoke;
+  border: 15px solid burlywood;
+  padding: 90px;
+  margin: auto;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+}
+
+body{
+    background-image: url(https://cdn.pixabay.com/photo/2021/09/23/19/11/background-6650677_1280.jpg);
+}
